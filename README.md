@@ -3,6 +3,9 @@ A complete ORBIT preset with custom routes, zones and fine-tuned AI behavior, de
 
 Previously known as Live-Like ORBIT
 
+#
+
+
 I created this preset to bring SPT raids closer to the online Tarkov experience.
 
 PMCs have their own priorities. Some rush high-value loot spots, others focus on quests, hunt for PvP or take a slower approach. Some leave early with a backpack full of loot, while others stick around until the last few minutes. You might run into a squad rushing Dorms, catch someone looting Crackhouse, get sniped while crossing an open field or get extract camped after a particularly good raid.
