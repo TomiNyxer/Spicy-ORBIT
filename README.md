@@ -11,16 +11,22 @@ Previously known as Live-Like ORBIT
 
 I created this preset to bring SPT raids closer to the online Tarkov experience.
 
-PMCs have their own priorities. Some rush high-value loot spots, others focus on quests, hunt for PvP or take a slower approach. Some leave early with a backpack full of loot, while others stick around until the last few minutes. You might run into a squad rushing Dorms, catch someone looting Crackhouse, get sniped while crossing an open field or get extract camped after a particularly good raid.
+A lot of time has gone into figuring out where players usually go, which routes they take and where encounters are most likely to happen. Each map has been individually adjusted around popular loot runs, quest locations, PvP hotspots, common rotations and sniper positions.
 
-Each map has its own custom zones, routes and priorities, with attention given to how players would naturally move around the map and where encounters are most likely to happen.
+The same applies to PMC behavior. Different personalities have different priorities, influencing how they move around the map, approach objectives, search for loot, look for fights and decide when to extract.
 
-What’s included Full ORBIT configuration
+The idea is to have a raid that feels alive even when you’re nowhere near the action. PMCs have their own reasons for being there, and sometimes your paths just happen to cross.
 
--206 zones
+What’s included
 
--386 rush points, including 36 sniper positions
+Full ORBIT configuration
+Custom zones and routes for each supported map
+Rush objectives based on popular loot spots, quest locations and PvP hotspots
+Handpicked sniper positions and ambush locations
+Map-specific settings and objective priorities
+Adjusted PMC personalities, movement and squad behavior
+Reworked looting and extraction behavior
+Separate behavior settings for Scavs and Player Scavs
 
--13 supported map variants
 
 The goal is simple. Make every raid feel a little less predictable. 🌶️
