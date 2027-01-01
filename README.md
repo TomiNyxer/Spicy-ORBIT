@@ -1,6 +1,6 @@
 <img width="400" height="400" alt="Pikselová láhev Spicy Orbit" src="https://github.com/user-attachments/assets/76110f1a-a3d0-4098-814a-75d7024df599" />
 
-# Spicy-ORBIT ![GitHub all releases](https://shields.io)
+# Spicy-ORBIT
 
 A complete ORBIT preset with custom routes, zones and fine-tuned AI behavior, designed to bring your raids closer to the online Tarkov experience. 🌶️
 
