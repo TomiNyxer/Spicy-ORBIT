@@ -4,13 +4,13 @@
 
 I created this preset to bring SPT raids closer to the online Tarkov experience. *Previously known as [Live-Like ORBIT](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes).*
 
-[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Spicy-ORBIT/total?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Release date](https://img.shields.io/github/release-date-pre/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Spicy-ORBIT/total?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![SPT](https://img.shields.io/badge/SPT-5.0.x-D9501B?style=flat-square)](#installation) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/stargazers)
 
 **1.0.0 RC2 · Pre-release** for **SPT 5.0.x** and **ORBIT 4.0.0-RC2**.
 
 [![Download 1.0.0 RC2](https://img.shields.io/badge/Download%201.0.0%20RC2-D9501B?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) [![SPT Forge](https://img.shields.io/badge/SPT%20Forge-216798?style=for-the-badge)](https://sp-mod.com/addon/135/spici-orbit) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](./CHANGELOG.md) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose)
 
-[Installation](#installation) · [TomiNXR](https://github.com/TomiNyxer)
+[Installation](#installation) · [FAQ](#faq) · [Spicy SAIN](https://github.com/TomiNyxer/Spicy-SAIN) · [TomiNXR](https://github.com/TomiNyxer)
 
 ## What to expect
 
