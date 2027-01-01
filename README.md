@@ -4,13 +4,13 @@
 
 I created this preset to bring SPT raids closer to the online Tarkov experience. *Previously known as [Live-Like ORBIT](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes).*
 
-[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Spicy-ORBIT/total?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Release date](https://img.shields.io/github/release-date/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Spicy-ORBIT/total?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Release date](https://img.shields.io/github/release-date-pre/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B)](https://github.com/TomiNyxer/Spicy-ORBIT/stargazers)
 
 **1.0.0 RC2 · Pre-release** for **SPT 5.0.x** and **ORBIT 4.0.0-RC2**.
 
-[![Download 1.0.0 RC2](https://img.shields.io/badge/Download%201.0.0%20RC2-D9501B?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose)
+[![Download 1.0.0 RC2](https://img.shields.io/badge/Download%201.0.0%20RC2-D9501B?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) [![SPT Forge](https://img.shields.io/badge/SPT%20Forge-216798?style=for-the-badge)](https://sp-mod.com/addon/135/spici-orbit) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose)
 
-[Installation](#installation) · [ORBIT on Forge](https://forge.sp-tarkov.com/mod/2706/orbit) · [TomiNXR](https://github.com/TomiNyxer)
+[Installation](#installation) · [TomiNXR](https://github.com/TomiNyxer)
 
 ## What to expect
 
@@ -52,7 +52,7 @@ The idea is to have a raid that feels alive even when you're nowhere near the ac
 
 ## Installation
 
-1. Install a compatible version of [ORBIT by Chazut](https://forge.sp-tarkov.com/mod/2706/orbit). Back up any custom settings you want to keep.
+1. Install a compatible version of [ORBIT by Chazut](https://sp-mod.com/mod/2706/orbit). Back up any custom settings you want to keep.
 2. Download the [Spicy ORBIT 1.0.0 RC2 ZIP](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) from **Assets**. GitHub’s *Source code* archives only contain the repository files.
 3. Extract the ZIP into your main SPT folder and start the SPT server.
 4. Open the [ORBIT dashboard](https://127.0.0.1:6969/orbit) on the server PC. If you changed the server address or port, use your own address.
@@ -87,6 +87,6 @@ In **Presets**, select your previous preset, apply **Config + Zones** and click 
 
 Special thanks to Chazut for creating ORBIT and to everyone who has helped shape this preset through feedback, suggestions and testing.
 
-Found an issue, noticed some unusual bot behavior or know a spot I missed? [Open a report](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose) or leave a comment on Forge. Map-specific feedback is especially helpful.
+Found an issue, noticed some unusual bot behavior or know a spot I missed? [Open a report](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose) or leave a comment on [Forge](https://sp-mod.com/addon/135/spici-orbit). Map-specific feedback is especially helpful.
 
 If you enjoy Spicy ORBIT, an endorsement is always appreciated! 🌶️
