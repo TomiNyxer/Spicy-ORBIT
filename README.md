@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/76110f1a-a3d0-4098-814a-75d7024df599" width="176" alt="Spicy ORBIT artwork"></p>
+<img src="./assets/banner.png" width="100%" alt="Spicy ORBIT">
 
 # 🌶️ Spicy ORBIT
 
