@@ -1,34 +1,18 @@
+<p align="center"><img src="https://github.com/user-attachments/assets/76110f1a-a3d0-4098-814a-75d7024df599" width="176" alt="Spicy ORBIT artwork"></p>
 
+# 🌶️ Spicy ORBIT
 
-# Spicy-ORBIT 🌶️ ![GitHub all releases](https://img.shields.io/github/downloads/TomiNyxer/Spicy-ORBIT/total)
+I created this preset to bring SPT raids closer to the online Tarkov experience. *Previously known as [Live-Like ORBIT](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes).*
 
-<img width="500" height="500" alt="Pikselová láhev Spicy Orbit" src="https://github.com/user-attachments/assets/76110f1a-a3d0-4098-814a-75d7024df599" />
+[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Spicy-ORBIT/total?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Release date](https://img.shields.io/github/release-date/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Spicy-ORBIT?style=flat-square&color=D9501B&include_prereleases=true)](https://github.com/TomiNyxer/Spicy-ORBIT/stargazers)
 
+**1.0.0 RC2 · Pre-release** for **SPT 5.0.x** and **ORBIT 4.0.0-RC2**.
 
-### OVERVIEW
+[![Download 1.0.0 RC2](https://img.shields.io/badge/Download%201.0.0%20RC2-D9501B?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose)
 
+[Installation](#installation) · [ORBIT on Forge](https://forge.sp-tarkov.com/mod/2706/orbit) · [TomiNXR](https://github.com/TomiNyxer)
 
-_Previously known as Live-Like ORBIT_
-
-I created this preset to bring SPT raids closer to the online Tarkov experience.
-
-A lot of time has gone into figuring out where players usually go, which routes they take and where encounters are most likely to happen. Each map has been individually adjusted around popular loot runs, quest locations, PvP hotspots, common rotations and sniper positions.
-
-The same applies to PMC behavior. Different personalities have different priorities, influencing how they move around the map, approach objectives, search for loot, look for fights and decide when to extract.
-
-The idea is to have a raid that feels alive even when you're nowhere near the action. PMCs have their own reasons for being there, and sometimes your paths just happen to cross.
-
-What's included
-- Full ORBIT configuration
-- Custom zones and routes for each supported map
-- Rush objectives based on popular loot spots, quest locations and PvP hotspots
-- Handpicked sniper positions and ambush locations
-- Map-specific settings and objective priorities
-- Adjusted PMC personalities, movement and squad behavior
-- Reworked looting and extraction behavior
-- Separate behavior settings for Scavs and Player Scavs
-- 
-### WHAT TO EXPECT
+## What to expect
 
 You might rush Dorms only to find someone already upstairs, catch a squad rotating from Crackhouse towards Stronghold or get sniped from the rocks overlooking Scav Village on Woods.
 
@@ -42,32 +26,67 @@ You might have Resort all to yourself in one raid and spend half the next one tr
 
 And yes, you might still get extract camped. 🙂
 
+**Inside RC2** · 13 map variants · 219 zones · 411 rush points, including 44 sniper positions
 
-### INSTALLATION
+<details>
+<summary><strong>Routes, personalities and preset contents</strong></summary>
 
+A lot of time has gone into figuring out where players usually go, which routes they take and where encounters are most likely to happen. Each map has been individually adjusted around popular loot runs, quest locations, PvP hotspots, common rotations and sniper positions.
 
+The same applies to PMC behavior. Different personalities have different priorities, influencing how they move around the map, approach objectives, search for loot, look for fights and decide when to extract.
 
-Make sure you have a compatible version of ORBIT installed first.
-1. Extract the downloaded ZIP directly into your main SPT installation folder.
-2. Start the SPT Server.
-3. Open the ORBIT web interface.
-4. Navigate to the Presets tab.
-5. Find Spicy ORBIT and click Use preset.
-6. Select Config + zones to apply the complete preset.
-7. Click Use preset again to confirm.
-8. Click Save in the top right corner.
+The idea is to have a raid that feels alive even when you're nowhere near the action. PMCs have their own reasons for being there, and sometimes your paths just happen to cross.
 
+**What's included**
 
-_**Updating from a previous version**_
+- Full ORBIT configuration
+- Custom zones and routes for each supported map
+- Rush objectives based on popular loot spots, quest locations and PvP hotspots
+- Handpicked sniper positions and ambush locations
+- Map-specific settings and objective priorities
+- Adjusted PMC personalities, movement and squad behavior
+- Reworked looting and extraction behavior
+- Separate behavior settings for Scavs and Player Scavs
+
+</details>
+
+## Installation
+
+1. Install a compatible version of [ORBIT by Chazut](https://forge.sp-tarkov.com/mod/2706/orbit). Back up any custom settings you want to keep.
+2. Download the [Spicy ORBIT 1.0.0 RC2 ZIP](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) from **Assets**. GitHub’s *Source code* archives only contain the repository files.
+3. Extract the ZIP into your main SPT folder and start the SPT server.
+4. Open the [ORBIT dashboard](https://127.0.0.1:6969/orbit) on the server PC. If you changed the server address or port, use your own address.
+5. Under **Presets**, find **Spicy ORBIT** and click **Use preset**.
+6. Select **Config + Zones**, confirm with **Use preset**, then click **Save** in the top right.
+
+<details>
+<summary><strong>Update an existing installation</strong></summary>
+
 Simply extract the new ZIP into your main SPT folder and overwrite the existing files. If Spicy ORBIT is already your active preset, the update will be applied automatically. No need to select it again.
 
-If you've made personal changes, ORBIT will have created a separate Custom preset. To use the latest version of Spicy ORBIT, follow steps 4–8 again.
+If you've made personal changes, ORBIT will have created a separate Custom preset. To use the latest version of Spicy ORBIT, follow steps 4–6 again.
 
+</details>
 
-### CREDITS & SUPPORT
+<details>
+<summary><strong>Switch back or uninstall</strong></summary>
+
+In **Presets**, select your previous preset, apply **Config + Zones** and click **Save**. To remove Spicy ORBIT from the list, stop SPT and use the original ZIP as a file list. Remove only files unique to this preset. Restore any overwritten files from your backup and leave shared ORBIT folders intact.
+
+</details>
+
+## FAQ
+
+**Do I need Live-Like ORBIT first?** No. Install ORBIT and then apply Spicy ORBIT directly.
+
+**Why are my changes still active after updating?** Check whether **Custom** is selected. Back up your edits before reapplying Spicy ORBIT.
+
+**Why was Dorms empty?** Quest objectives, loot and PMC personalities all affect where squads go. If a location stays empty across several raids, [send map feedback](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new?template=01-map.yml).
+
+## Credits & feedback
 
 Special thanks to Chazut for creating ORBIT and to everyone who has helped shape this preset through feedback, suggestions and testing.
 
-Found an issue, noticed some unusual bot behavior or know a spot I missed? Feel free to leave a comment on Forge. Map-specific feedback is especially helpful.
+Found an issue, noticed some unusual bot behavior or know a spot I missed? [Open a report](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose) or leave a comment on Forge. Map-specific feedback is especially helpful.
 
 If you enjoy Spicy ORBIT, an endorsement is always appreciated! 🌶️

@@ -1,0 +1,64 @@
+name: AI behavior
+description: Report unusual looting, roaming, squad movement or extraction.
+title: '[AI] '
+body:
+- type: input
+  id: versions
+  attributes:
+    label: Preset, SPT and ORBIT versions
+    placeholder: e.g. Spicy 1.0.0 RC2 / SPT 5.0.x / ORBIT 4.0.0-RC2
+  validations:
+    required: true
+- type: input
+  id: bots
+  attributes:
+    label: Which bots were involved?
+    placeholder: PMC squad, solo PMC, Scav, Player Scav or unknown
+  validations:
+    required: true
+- type: input
+  id: location
+  attributes:
+    label: Map and exact location
+    placeholder: e.g. Customs, upstairs in Crackhouse
+  validations:
+    required: true
+- type: input
+  id: time
+  attributes:
+    label: Approximate time since raid start
+    placeholder: e.g. 12 minutes
+  validations:
+    required: false
+- type: textarea
+  id: behavior
+  attributes:
+    label: What happened?
+    description: Describe what the bots did and what you expected instead.
+  validations:
+    required: true
+- type: dropdown
+  id: frequency
+  attributes:
+    label: How often did this happen?
+    options:
+    - Once
+    - Several raids
+    - Every raid
+    - Unknown
+  validations:
+    required: true
+- type: input
+  id: mods
+  attributes:
+    label: Other AI or spawn mods
+    placeholder: Include versions and custom settings if relevant.
+  validations:
+    required: false
+- type: textarea
+  id: evidence
+  attributes:
+    label: Screenshots, logs or Raid Review
+    description: Attach a clip, route screenshot or relevant log excerpt. Remove personal details first.
+  validations:
+    required: false

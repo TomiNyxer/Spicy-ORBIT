@@ -1,0 +1,25 @@
+name: Suggestion
+description: Suggest a change to the preset.
+title: '[Idea] '
+body:
+- type: textarea
+  id: problem
+  attributes:
+    label: What would you like to improve?
+    description: Describe a raid or situation where this would help.
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: Suggested change
+    description: What should happen instead?
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Screenshots, logs or Raid Review
+    description: Attach a clip, route screenshot or relevant log excerpt. Remove personal details first.
+  validations:
+    required: false

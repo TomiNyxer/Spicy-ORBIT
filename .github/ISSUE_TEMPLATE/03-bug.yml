@@ -1,0 +1,39 @@
+name: Installation or preset bug
+description: Report an import, update or configuration problem.
+title: '[Bug] '
+body:
+- type: input
+  id: versions
+  attributes:
+    label: Preset, SPT and ORBIT versions
+    placeholder: e.g. Spicy 1.0.0 RC2 / SPT 5.0.x / ORBIT 4.0.0-RC2
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can I reproduce it?
+    description: List your steps, including the preset and options selected in ORBIT.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: Expected and actual result
+    description: Include the exact error message if one appeared.
+  validations:
+    required: true
+- type: input
+  id: mods
+  attributes:
+    label: Other AI or spawn mods
+    placeholder: Include versions and custom settings if relevant.
+  validations:
+    required: false
+- type: textarea
+  id: evidence
+  attributes:
+    label: Screenshots, logs or Raid Review
+    description: Attach a clip, route screenshot or relevant log excerpt. Remove personal details first.
+  validations:
+    required: false
