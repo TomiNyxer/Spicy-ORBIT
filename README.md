@@ -8,7 +8,7 @@ I created this preset to bring SPT raids closer to the online Tarkov experience.
 
 **1.0.0 RC2 · Pre-release** for **SPT 5.0.x** and **ORBIT 4.0.0-RC2**.
 
-[![Download 1.0.0 RC2](https://img.shields.io/badge/Download%201.0.0%20RC2-D9501B?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) [![SPT Forge](https://img.shields.io/badge/SPT%20Forge-216798?style=for-the-badge)](https://sp-mod.com/addon/135/spici-orbit) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose)
+[![Download 1.0.0 RC2](https://img.shields.io/badge/Download%201.0.0%20RC2-D9501B?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/releases/download/1.0.0RC2/Spicy-ORBIT-1.0.0-RC2.zip) [![SPT Forge](https://img.shields.io/badge/SPT%20Forge-216798?style=for-the-badge)](https://sp-mod.com/addon/135/spici-orbit) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](./CHANGELOG.md) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Spicy-ORBIT/issues/new/choose)
 
 [Installation](#installation) · [TomiNXR](https://github.com/TomiNyxer)
 
@@ -26,7 +26,36 @@ You might have Resort all to yourself in one raid and spend half the next one tr
 
 And yes, you might still get extract camped. 🙂
 
-**Inside RC2** · 13 map variants · 219 zones · 411 rush points, including 44 sniper positions
+**Inside RC2** · 13 map variants · 219 zones · 369 of 411 rush points enabled, including 44 sniper spots
+
+<details>
+<summary><strong>Map statistics · 1.0.0 RC2</strong></summary>
+
+| Map variant | Zones | Rush points | Enabled | Sniper spots |
+|:---|---:|---:|---:|---:|
+| Customs | 26 | 44 | 39 | 7 |
+| Factory (day) | 12 | 12 | 6 | 0 |
+| Factory (night) | 12 | 12 | 6 | 0 |
+| Ground Zero | 14 | 22 | 22 | 3 |
+| Ground Zero (high level) | 14 | 37 | 37 | 3 |
+| Interchange | 18 | 49 | 46 | 5 |
+| Labs | 18 | 20 | 5 | 0 |
+| Labyrinth | 3 | 19 | 19 | 0 |
+| Lighthouse | 16 | 24 | 23 | 4 |
+| Reserve | 22 | 33 | 33 | 4 |
+| Shoreline | 22 | 47 | 44 | 7 |
+| Streets of Tarkov | 24 | 45 | 44 | 4 |
+| Woods | 18 | 47 | 45 | 7 |
+| **Total** | **219** | **411** | **369** | **44** |
+
+**How to read the table**  
+Zones include both built-in and custom zones. Of the 411 rush points, 369 are enabled and 42 are disabled. All 44 sniper spots are enabled and already counted in both rush point columns.
+
+Each row represents one preset configuration. Factory and Ground Zero each have two variants, so shared locations can appear in both rows.
+
+Source: `zones.json` in [Spicy ORBIT 1.0.0 RC2](https://github.com/TomiNyxer/Spicy-ORBIT/releases/tag/1.0.0RC2).
+
+</details>
 
 <details>
 <summary><strong>Routes, personalities and preset contents</strong></summary>
